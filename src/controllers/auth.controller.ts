@@ -253,12 +253,12 @@ export const requestPasswordReset = async (
         Thank you,<br>
         Perametrics`;
 
+    await sendEmail(user.email, 'Password Reset Request', html);
+
     res.status(200).json({
       message:
         'Password reset token generated successfully. Please check your email for the token',
     });
-
-    await sendEmail(user.email, 'Password Reset Request', html);
   } catch (error) {
     next(error);
   }
