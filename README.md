@@ -88,8 +88,8 @@ REDIS_PASSWORD=password
 TZ=Asia/Manila
 
 #Email sender configuration
-RESEND_API_KEY=your_resend_api_key
-RESEND_EMAIL_SENDER=your_email
+BREVO_API_KEY=your_resend_api_key
+BREVO_SENDER_EMAIL=your_email
 ```
 
 ## Install dependencies
